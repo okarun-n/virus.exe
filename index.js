@@ -1,2 +1,2 @@
 console.log('hello monkey');
-        alert('ur pc got hacked lol')
+        alert('ur mobile got hacked lol')
